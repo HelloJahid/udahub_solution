@@ -1,0 +1,15 @@
+# UDA-Hub - verified dependency set
+# Python 3.12 (developed and tested on GitHub Codespaces)
+
+langchain>=0.3,<0.4
+langchain-core>=0.3.78,<0.4
+langchain-openai>=0.3,<0.4
+langgraph>=0.6.7,<0.7
+
+sqlalchemy>=2.0
+pydantic>=2.0
+python-dotenv>=1.0
+openai>=1.0
+
+jupyter>=1.0
+ipykernel>=6.25

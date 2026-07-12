@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Secrets - never commit
+.env
+
+# Databases - per project DON'Ts, do not submit .db files
+*.db
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
